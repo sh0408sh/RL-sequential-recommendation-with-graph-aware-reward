@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.pyc
+
+# Model checkpoints and cached tensors (~5.5 GB): all regenerable with the scripts in README.md
+*.pt
+*.pth
+*.npy
+
+# Training logs
+*.log
+nohup.out
+
+# Generated graph signals / graph data (rebuilt by graph_reward.py, *_signal.py, build_graph.py, build_temporal.py)
+seqrl/graph_cache/
+semionline/signals/
+data/graph/*/
+
+# Old runs kept only locally
+semionline/_old/
+
+# Run directories keep only result.json (needed by sweep_summary.py / summarize_semi.py / summarize.py);
+# checkpoints and logs inside them are excluded by the patterns above.
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+wandb/
